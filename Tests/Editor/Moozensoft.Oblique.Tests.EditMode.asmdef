@@ -1,0 +1,15 @@
+{
+  "name": "Moozensoft.Oblique.Tests.EditMode",
+  "rootNamespace": "Moozensoft.Oblique.Tests.EditMode",
+  "references": [
+    "Moozensoft.Oblique",
+    "Moozensoft.Oblique.Editor",
+    "Unity.2D.Tilemap.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

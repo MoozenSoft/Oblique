@@ -1,0 +1,11 @@
+{
+  "name": "Moozensoft.Oblique.Editor",
+  "rootNamespace": "Moozensoft.Oblique.Editor",
+  "references": [
+    "Moozensoft.Oblique",
+    "Unity.2D.Tilemap.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

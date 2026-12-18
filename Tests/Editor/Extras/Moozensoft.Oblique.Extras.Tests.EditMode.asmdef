@@ -1,0 +1,28 @@
+{
+  "name": "Moozensoft.Oblique.Extras.Tests.EditMode",
+  "rootNamespace": "Moozensoft.Oblique.Extras.Tests.EditMode",
+  "references": [
+    "Unity.2D.Tilemap.Editor",
+    "Unity.2D.Tilemap.Extras",
+    "Unity.2D.Tilemap.Extras.Editor",
+    "Moozensoft.Oblique",
+    "Moozensoft.Oblique.Editor",
+    "Moozensoft.Oblique.Extras.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "defineConstraints": [
+    "OBLIQUE_EXTRAS"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.2d.tilemap.extras",
+      "expression": "[9.0.1,10.0.0)",
+      "define": "OBLIQUE_EXTRAS"
+    }
+  ]
+}

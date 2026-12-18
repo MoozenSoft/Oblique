@@ -1,0 +1,21 @@
+{
+  "name": "Moozensoft.Oblique.Extras.Tests.PlayMode",
+  "rootNamespace": "Moozensoft.Oblique.Extras.Tests.PlayMode",
+  "references": [
+    "Moozensoft.Oblique",
+    "Unity.2D.Tilemap.Extras"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "defineConstraints": [
+    "OBLIQUE_EXTRAS"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.2d.tilemap.extras",
+      "expression": "[9.0.1,10.0.0)",
+      "define": "OBLIQUE_EXTRAS"
+    }
+  ]
+}

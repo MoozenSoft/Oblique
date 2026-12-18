@@ -1,0 +1,24 @@
+{
+  "name": "Moozensoft.Oblique.Extras.Editor",
+  "rootNamespace": "Moozensoft.Oblique.Editor.Extras",
+  "references": [
+    "Unity.2D.Tilemap.Editor",
+    "Unity.2D.Tilemap.Extras",
+    "Unity.2D.Tilemap.Extras.Editor",
+    "Moozensoft.Oblique",
+    "Moozensoft.Oblique.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "defineConstraints": [
+    "OBLIQUE_EXTRAS"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.2d.tilemap.extras",
+      "expression": "[9.0.1,10.0.0)",
+      "define": "OBLIQUE_EXTRAS"
+    }
+  ]
+}

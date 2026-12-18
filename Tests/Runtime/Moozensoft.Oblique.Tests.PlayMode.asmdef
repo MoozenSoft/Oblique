@@ -1,0 +1,10 @@
+{
+  "name": "Moozensoft.Oblique.Tests.PlayMode",
+  "rootNamespace": "Moozensoft.Oblique.Tests.PlayMode",
+  "references": [
+    "Moozensoft.Oblique"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}
